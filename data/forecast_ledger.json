@@ -92,7 +92,7 @@
     "mean": 94.6385,
     "z": 1.1910538841875145,
     "reason": "The latest value is 1.19 standard deviations above its 20-observation mean. The rule expects a move toward that mean.",
-    "status": "pending",
+    "status": "resolved",
     "sources_fetched_at": {
       "wti": "2026-12-03T21:43:24.797563+00:00",
       "brent": "2026-12-03T21:43:24.797563+00:00",
@@ -100,7 +100,12 @@
       "ulsd_nyh": "2026-12-03T21:43:24.797563+00:00",
       "crude_stocks": "2026-12-03T21:43:24.797563+00:00",
       "cot_wti": "2026-12-03T21:43:24.797563+00:00"
-    }
+    },
+    "observed_at": "2026-12-17T02:42:34.525232+00:00",
+    "end_date": "2026-12-10",
+    "end_value": 90.83,
+    "move": -7.450000000000003,
+    "hit": true
   },
   {
     "id": "spot-reversion-20-v2:wti_brent:2026-12-01",
@@ -114,7 +119,7 @@
     "mean": -6.3705,
     "z": -1.0523559781555651,
     "reason": "The latest value is 1.05 standard deviations below its 20-observation mean. The rule expects a move toward that mean.",
-    "status": "pending",
+    "status": "resolved",
     "sources_fetched_at": {
       "wti": "2026-12-03T21:43:24.797563+00:00",
       "brent": "2026-12-03T21:43:24.797563+00:00",
@@ -122,7 +127,12 @@
       "ulsd_nyh": "2026-12-03T21:43:24.797563+00:00",
       "crude_stocks": "2026-12-03T21:43:24.797563+00:00",
       "cot_wti": "2026-12-03T21:43:24.797563+00:00"
-    }
+    },
+    "observed_at": "2026-12-17T02:42:34.525232+00:00",
+    "end_date": "2026-12-10",
+    "end_value": -7.079999999999998,
+    "move": 4.480000000000004,
+    "hit": true
   },
   {
     "id": "spot-reversion-20-v2:brent:2026-12-08",
@@ -188,6 +198,94 @@
       "ulsd_nyh": "2026-12-10T10:41:11.570111+00:00",
       "crude_stocks": "2026-12-10T10:41:11.570111+00:00",
       "cot_wti": "2026-12-10T10:41:11.570111+00:00"
+    }
+  },
+  {
+    "id": "spot-reversion-20-v2:wti:2026-12-15",
+    "version": "spot-reversion-20-v2",
+    "metric": "wti",
+    "issued_at": "2026-12-17T02:42:34.525232+00:00",
+    "as_of": "2026-12-15",
+    "due_on": "2026-12-24",
+    "direction": 1,
+    "start_value": 77.73,
+    "mean": 83.998,
+    "z": -2.0413790897007584,
+    "reason": "The latest value is 2.04 standard deviations below its 20-observation mean. The rule expects a move toward that mean.",
+    "status": "pending",
+    "sources_fetched_at": {
+      "wti": "2026-12-17T02:42:32.482196+00:00",
+      "brent": "2026-12-17T02:42:32.482196+00:00",
+      "gasoline_nyh": "2026-12-17T02:42:32.482196+00:00",
+      "ulsd_nyh": "2026-12-17T02:42:32.482196+00:00",
+      "crude_stocks": "2026-12-17T02:42:32.482196+00:00",
+      "cot_wti": "2026-12-17T02:42:32.482196+00:00"
+    }
+  },
+  {
+    "id": "spot-reversion-20-v2:brent:2026-12-15",
+    "version": "spot-reversion-20-v2",
+    "metric": "brent",
+    "issued_at": "2026-12-17T02:42:34.525232+00:00",
+    "as_of": "2026-12-15",
+    "due_on": "2026-12-24",
+    "direction": 1,
+    "start_value": 83.33,
+    "mean": 94.433,
+    "z": -2.003270282540164,
+    "reason": "The latest value is 2.00 standard deviations below its 20-observation mean. The rule expects a move toward that mean.",
+    "status": "pending",
+    "sources_fetched_at": {
+      "wti": "2026-12-17T02:42:32.482196+00:00",
+      "brent": "2026-12-17T02:42:32.482196+00:00",
+      "gasoline_nyh": "2026-12-17T02:42:32.482196+00:00",
+      "ulsd_nyh": "2026-12-17T02:42:32.482196+00:00",
+      "crude_stocks": "2026-12-17T02:42:32.482196+00:00",
+      "cot_wti": "2026-12-17T02:42:32.482196+00:00"
+    }
+  },
+  {
+    "id": "spot-reversion-20-v2:wti_brent:2026-12-15",
+    "version": "spot-reversion-20-v2",
+    "metric": "wti_brent",
+    "issued_at": "2026-12-17T02:42:34.525232+00:00",
+    "as_of": "2026-12-15",
+    "due_on": "2026-12-24",
+    "direction": -1,
+    "start_value": -5.599999999999994,
+    "mean": -10.175,
+    "z": 1.066682513968957,
+    "reason": "The latest value is 1.07 standard deviations above its 20-observation mean. The rule expects a move toward that mean.",
+    "status": "pending",
+    "sources_fetched_at": {
+      "wti": "2026-12-17T02:42:32.482196+00:00",
+      "brent": "2026-12-17T02:42:32.482196+00:00",
+      "gasoline_nyh": "2026-12-17T02:42:32.482196+00:00",
+      "ulsd_nyh": "2026-12-17T02:42:32.482196+00:00",
+      "crude_stocks": "2026-12-17T02:42:32.482196+00:00",
+      "cot_wti": "2026-12-17T02:42:32.482196+00:00"
+    }
+  },
+  {
+    "id": "spot-reversion-20-v2:crack_321:2026-12-15",
+    "version": "spot-reversion-20-v2",
+    "metric": "crack_321",
+    "issued_at": "2026-12-17T02:42:34.525232+00:00",
+    "as_of": "2026-12-15",
+    "due_on": "2026-12-24",
+    "direction": 1,
+    "start_value": 25.912000000000017,
+    "mean": 30.4233,
+    "z": -1.4097474479132528,
+    "reason": "The latest value is 1.41 standard deviations below its 20-observation mean. The rule expects a move toward that mean.",
+    "status": "pending",
+    "sources_fetched_at": {
+      "wti": "2026-12-17T02:42:32.482196+00:00",
+      "brent": "2026-12-17T02:42:32.482196+00:00",
+      "gasoline_nyh": "2026-12-17T02:42:32.482196+00:00",
+      "ulsd_nyh": "2026-12-17T02:42:32.482196+00:00",
+      "crude_stocks": "2026-12-17T02:42:32.482196+00:00",
+      "cot_wti": "2026-12-17T02:42:32.482196+00:00"
     }
   }
 ]

@@ -1,49 +1,49 @@
 {
   "wti": {
-    "last_attempt": "2026-12-16T09:56:39.731701+00:00",
+    "last_attempt": "2026-12-17T02:42:32.482196+00:00",
     "status": "ok",
-    "last_success": "2026-12-16T09:56:39.731701+00:00",
-    "latest": "2026-12-08",
-    "rows": 2980,
-    "error": null
-  },
-  "brent": {
-    "last_attempt": "2026-12-16T09:56:39.731701+00:00",
-    "status": "ok",
-    "last_success": "2026-12-16T09:56:39.731701+00:00",
-    "latest": "2026-12-08",
-    "rows": 3031,
-    "error": null
-  },
-  "gasoline_nyh": {
-    "last_attempt": "2026-12-16T09:56:39.731701+00:00",
-    "status": "ok",
-    "last_success": "2026-12-16T09:56:39.731701+00:00",
-    "latest": "2026-12-08",
+    "last_success": "2026-12-17T02:42:32.482196+00:00",
+    "latest": "2026-12-15",
     "rows": 2985,
     "error": null
   },
-  "ulsd_nyh": {
-    "last_attempt": "2026-12-16T09:56:39.731701+00:00",
+  "brent": {
+    "last_attempt": "2026-12-17T02:42:32.482196+00:00",
     "status": "ok",
-    "last_success": "2026-12-16T09:56:39.731701+00:00",
-    "latest": "2026-12-08",
-    "rows": 2986,
+    "last_success": "2026-12-17T02:42:32.482196+00:00",
+    "latest": "2026-12-15",
+    "rows": 3036,
+    "error": null
+  },
+  "gasoline_nyh": {
+    "last_attempt": "2026-12-17T02:42:32.482196+00:00",
+    "status": "ok",
+    "last_success": "2026-12-17T02:42:32.482196+00:00",
+    "latest": "2026-12-15",
+    "rows": 2990,
+    "error": null
+  },
+  "ulsd_nyh": {
+    "last_attempt": "2026-12-17T02:42:32.482196+00:00",
+    "status": "ok",
+    "last_success": "2026-12-17T02:42:32.482196+00:00",
+    "latest": "2026-12-15",
+    "rows": 2991,
     "error": null
   },
   "crude_stocks": {
-    "last_attempt": "2026-12-16T09:56:39.731701+00:00",
+    "last_attempt": "2026-12-17T02:42:32.482196+00:00",
     "status": "ok",
-    "last_success": "2026-12-16T09:56:39.731701+00:00",
-    "latest": "2026-12-04",
-    "rows": 623,
+    "last_success": "2026-12-17T02:42:32.482196+00:00",
+    "latest": "2026-12-11",
+    "rows": 624,
     "error": null
   },
   "cot_wti": {
-    "last_attempt": "2026-12-16T09:56:39.731701+00:00",
+    "last_attempt": "2026-12-17T02:42:32.482196+00:00",
     "status": "ok",
-    "last_success": "2026-12-16T09:56:39.731701+00:00",
-    "latest": "2026-12-08",
+    "last_success": "2026-12-17T02:42:32.482196+00:00",
+    "latest": "2026-12-14",
     "rows": 1000,
     "error": null
   }
